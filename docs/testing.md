@@ -1,6 +1,6 @@
 # Testing
 
-The project has 76 automated unit tests in the `tests/` folder, written with Python's built-in `unittest`. They need no internet connection.
+The project has 85 automated unit tests in the `tests/` folder, written with Python's built-in `unittest`. They need no internet connection.
 
 ## Requirements
 
@@ -17,7 +17,7 @@ pip install -r requirements.txt
 From the project's root folder:
 
 ```bash
-python -m unittest discover -s . -p "test_*.py"
+python -m unittest discover -s tests -v
 ```
 
 On Windows, use `py` instead of `python` if `python` is not recognized. If you use `pytest`, `python -m pytest tests` also works.
@@ -28,7 +28,6 @@ On Windows, use `py` instead of `python` if `python` is not recognized. If you u
 2. Click **Configure Python Tests**, then choose **unittest**, the folder **tests**, and the pattern `test_*.py`.
 3. Click **Run All Tests**. Every test should show a green check.
 
-A successful run ends with `OK`. VS Code's Testing panel also counts subtests (checks repeated over several values), so it shows a higher total, 88, than the 76 tests reported by `unittest`.
 
 ## What is covered
 
@@ -39,6 +38,7 @@ A successful run ends with `OK`. VS Code's Testing panel also counts subtests (c
 | `test_cli.py` | 21 | Menu content and centering, the user's input handling, every display method, acronym labels, the full report |
 | `test_network_info.py` | 6 | Interfaces with and without IPv4 or MAC, several interfaces, no interfaces, one real call |
 | `test_port_scanner.py` | 9 | Port range validation, open and closed ports, scanning ranges |
+| `test_app.py` | 9 | Application integration: menu, public IPs, IPv6 errors, geolocation, local network, subnet calculator, port scan, full report, invalid choice |
 
 ## How the tests avoid the internet
 

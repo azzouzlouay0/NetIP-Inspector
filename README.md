@@ -65,7 +65,7 @@ NetIP-Inspector/
 ## Running the tests
 
 ```bash
-python -m unittest discover -s . -p "test_*.py"
+python -m unittest discover -s tests -v
 ```
 
 The tests need no internet connection. See [docs/testing.md](docs/testing.md) for details.
